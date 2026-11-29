@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header"><div class="wrap"><a class="brand" href="./"><svg width="40" height="40" viewBox="0 0 132 132" aria-hidden="true"><rect width="132" height="132" rx="30" fill="#3F5E36"/><path d="M30 104 V70 a36 36 0 0 1 72 0 V104 Z" fill="#F3EDE3"/><path d="M48 104 V74 a18 18 0 0 1 36 0 V104 Z" fill="#2A241D"/><path d="M74 34 h14 v24 l-7 -6 l-7 6 Z" fill="#E9B872"/></svg><span>Burrow</span></a><nav class="site-nav" aria-label="Site"><a href="./#promises">Features</a><a href="./#pro">Pro</a><a href="./#pocket">Coming from Pocket</a><a href="privacy.html">Privacy</a></nav></div></header>
+<header class="site-header"><div class="wrap"><a class="brand" href="./"><svg width="40" height="40" viewBox="0 0 132 132" aria-hidden="true"><rect width="132" height="132" rx="30" fill="#3F5E36"/><path d="M30 104 V70 a36 36 0 0 1 72 0 V104 Z" fill="#F3EDE3"/><path d="M48 104 V74 a18 18 0 0 1 36 0 V104 Z" fill="#2A241D"/><path d="M74 34 h14 v24 l-7 -6 l-7 6 Z" fill="#E9B872"/></svg><span>Burrow</span></a><nav class="site-nav" aria-label="Site"><a href="./#see-it">See it</a><a href="./#promises">Features</a><a href="./#pro">Pro</a><a href="./#pocket">Coming from Pocket</a><a href="privacy.html">Privacy</a></nav></div></header>
 <main>
 <section class="hero">
 <div class="wrap">
@@ -18,18 +18,28 @@
 <h1>Save any article. Read it offline. Keep it.</h1>
 <p class="lede">Burrow is a private read-later app for Android. There's no account, no ads and no tracking. Everything you save lives on your phone, and it stays yours.</p>
 <div class="actions">
+<!-- STORE BUTTON: the only place it lives. On launch day, replace the next line with:
+<a class="button button-primary" href="https://play.google.com/store/apps/details?id=io.github.aleksandar30.burrow">Get it on Google Play</a> -->
 <span class="status">Coming soon to Google Play</span>
 </div>
 <p class="small">Free to use. Pro is a one-time €9.99, never a subscription.<br>Want the iPhone version? Write to ivanoviclabs@gmail.com and we'll let you know when it's ready.</p>
 </div>
-<div class="phone" role="img" aria-label="Burrow's library on a phone, showing saved articles with their site and reading time">
-<p class="phone-title">Library</p>
-<div class="phone-rows">
-<div class="row"><b>How to Do Great Work</b><span>paulgraham.com · 53 min</span></div>
-<div class="row"><b>Microservices</b><span>martinfowler.com · 24 min</span></div>
-<div class="row"><b>Did Life Begin in an RNA World?</b><span>quantamagazine.org · 5 min</span></div>
-<div class="row"><b>Cocktail party ideas</b><span>danluu.com · 31 min</span></div>
+<figure class="hero-shot">
+<div class="device"><img src="img/reader-dark.webp" width="608" height="1080" fetchpriority="high" decoding="async" alt="An article open in Burrow's reader in the Dark theme: NASA's Webb image of the Cosmic Cliffs in the Carina Nebula above the start of the text"></div>
+</figure>
 </div>
+</section>
+
+<section class="section" id="see-it">
+<div class="wrap">
+<h2>See it</h2>
+<div class="shots" tabindex="0" role="region" aria-label="Screenshots of Burrow">
+<figure class="shot"><div class="device"><img src="img/library-light.webp" width="608" height="1080" loading="lazy" decoding="async" alt="Burrow's Library in the Light theme: saved articles such as NASA's Webb Reveals Cosmic Cliffs, Saturn, Red panda and Apollo 11, each with its site and reading time"></div><figcaption>Share from any app, and it's saved on your phone.</figcaption></figure>
+<figure class="shot"><div class="device"><img src="img/themes-light.webp" width="608" height="1080" loading="lazy" decoding="async" alt="The reading options sheet: Light, Sepia, Dark, Night and Dusk themes, five fonts, text size, line spacing and text width"></div><figcaption>Light, Sepia, Dark, Night or Dusk, in the font you like.</figcaption></figure>
+<figure class="shot"><div class="device"><img src="img/highlight-sepia.webp" width="608" height="1080" loading="lazy" decoding="async" alt="A highlighted passage in the Red panda article, in the Sepia theme, with the note: Ailurus fulgens means the shining cat. Lovely name."></div><figcaption>Highlight a passage and keep a note with it.</figcaption></figure>
+<figure class="shot"><div class="device"><img src="img/read-aloud-night.webp" width="608" height="1080" loading="lazy" decoding="async" alt="The Saturn article being read aloud in the true-black Night theme, with pause and stop buttons in the toolbar"></div><figcaption>Read aloud, here in the true-black Night theme.</figcaption></figure>
+<figure class="shot"><div class="device"><img src="img/widget.webp" width="608" height="1080" loading="lazy" decoding="async" alt="Burrow's Up next widget on an Android home screen, listing the next saved articles to read"></div><figcaption>Up next on your home screen, one tap from reading.</figcaption></figure>
+<figure class="shot"><div class="device"><img src="img/sync-light.webp" width="608" height="1080" loading="lazy" decoding="async" alt="The Sync screen: up to date, syncing through your own Google Drive, with the list of devices"></div><figcaption>Sync your phones through your own Google Drive.</figcaption></figure>
 </div>
 </div>
 </section>
@@ -49,6 +59,7 @@
 <section class="section" id="pro">
 <div class="wrap">
 <h2>Free, and Pro</h2>
+<div class="pro-row">
 <div class="table-box">
 <table>
 <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro, €9.99 once</th></tr></thead>
@@ -57,9 +68,12 @@
 <tr><td>Search, read aloud, import and export</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Sync through your own Google Drive</td><td class="no">No</td><td>Yes</td></tr>
 <tr><td>Save from Chrome and Firefox on your computer</td><td class="no">No</td><td>Yes</td></tr>
+<tr><td>Listen with the screen off</td><td class="no">No</td><td>Yes</td></tr>
 <tr><td>Highlights and notes, more fonts, the Night theme</td><td class="no">No</td><td>Yes</td></tr>
 </tbody>
 </table>
+</div>
+<figure class="pro-shot"><div class="device"><img src="img/pro-light.webp" width="608" height="1080" loading="lazy" decoding="async" alt="Burrow's Pro page: sync between your devices, save from your computer, highlights and notes, listen with the screen off, and more reading fonts and themes"></div></figure>
 </div>
 </div>
 </section>

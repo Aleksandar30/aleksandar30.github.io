@@ -61,12 +61,6 @@ p { margin: 0; }
 .status { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; background: var(--card); border: 1px solid var(--hairline); color: var(--ink-soft); font-weight: 600; }
 .small { font-size: 0.9rem; color: var(--ink-muted); }
 
-.phone { flex: 0 0 300px; margin: 0 auto; width: 300px; height: 600px; border: 10px solid var(--ink); border-radius: 40px; background: var(--paper); overflow: hidden; display: flex; flex-direction: column; }
-.phone-title { padding: 22px 18px 12px; font-family: var(--serif); font-weight: 600; font-size: 1.5rem; }
-.phone-rows { display: flex; flex-direction: column; gap: 10px; padding: 0 12px; }
-.row { background: var(--card); border-radius: 16px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
-.row b { font-family: var(--serif); font-size: 0.95rem; }
-.row span { font-size: 0.78rem; color: var(--ink-muted); }
 
 .band { background: var(--card); }
 .section { padding: 72px 0; }
@@ -99,3 +93,20 @@ td.no { color: var(--ink-muted); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .moss-band .contact { margin-top: 0; font-size: 1.05rem; }
 .moss-band .contact strong { user-select: all; }
+
+/* Real screenshots in a phone frame. The frame stays dark in both site themes. */
+.device { background: #14110e; padding: 8px; border-radius: 34px; box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 0 18px 40px -18px rgba(42,36,29,0.45); }
+.device img { display: block; width: 100%; height: auto; border-radius: 26px; background: var(--card); }
+figure { margin: 0; }
+.hero-shot { flex: 0 0 300px; width: 300px; max-width: 100%; margin: 0 auto; }
+
+.shots { display: grid; grid-auto-flow: column; grid-auto-columns: 220px; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 24px 20px; margin: 0 -24px; scroll-padding: 0 24px; overscroll-behavior-x: contain; }
+.shot { scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; }
+.shot figcaption { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.45; }
+@media (min-width: 900px) {
+  .shots { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 260px)); grid-auto-columns: auto; justify-content: space-between; row-gap: 48px; overflow: visible; margin: 0; padding: 0; }
+}
+
+.pro-row { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+.pro-row .table-box { flex: 1 1 520px; min-width: 0; }
+.pro-shot { flex: 0 0 240px; width: 240px; margin: 0 auto; }
